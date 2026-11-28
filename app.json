@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Football Live",
+    "slug": "football-live",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.shelly.footballlive",
+      "adaptiveIcon": {
+        "backgroundColor": "#0f0f1a"
+      }
+    }
+  }
+}
